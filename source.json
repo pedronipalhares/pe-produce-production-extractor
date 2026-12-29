@@ -1,0 +1,23 @@
+{
+  "name": "Peru · Produce production",
+  "hosts": [
+    "www.gob.pe"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "pe_produce_production",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "PE_PRODUCE_PRODUCTION_MONTHLY.csv",
+          "PE_PRODUCE_PRODUCTION_MONTHLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
